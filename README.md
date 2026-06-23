@@ -1,16 +1,68 @@
-## Hi there 👋
+# Hi 👋 I'm Harini Sai Balling
 
-<!--
-**harinisai1002-jpg/harinisai1002-jpg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Data Science Student at Ellenki College of Engineering and Technology
 
-Here are some ideas to get you started:
+🤖 AI/ML Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Passionate about Python, Java, SQL, HTML, CSS, JavaScript, and Data Analytics
+
+🌱 Currently learning Machine Learning and Web Development
+
+🚀 Looking for Internship Opportunities
+
+---
+
+## 👩‍💻 About Me
+
+- 🎓 B.Tech Data Science Student (CGPA: 9.05/10)
+- 💡 Interested in AI, Machine Learning, and Data Analytics
+- 📍 Hyderabad, Telangana, India
+- 📚 Currently improving my programming and development skills
+- 🤝 Open to internships and collaborative projects
+
+---
+
+## 🛠️ Skills
+
+### Programming Languages
+- Python
+- Java
+- C
+- SQL
+- JavaScript
+
+### Web Technologies
+- HTML
+- CSS
+- Node.js
+
+### AI / ML
+- Machine Learning
+- Pandas
+- NumPy
+- Image Processing
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- Jupyter Notebook
+- MySQL
+
+---
+
+## 📂 Projects
+
+### 🗑️ Smart Waste Management System
+AI-based waste classification using image processing and disposal recommendations.
+
+### 🐾 Animal Iris Detection
+AI-powered animal identification using iris recognition and image preprocessing.
+
+---
+
+## 📫 Connect with Me
+
+📧 Email: **harinisai.1002@gmail.com**
+
+💼 LinkedIn: **www.linkedin.com/in/harini-sai-balling-5340143b3**
